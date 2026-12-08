@@ -30,4 +30,13 @@ class InkwellDaily < Formula
     assert_match "Inkwell", shell_output("#{bin}/inkwell-daily help")
     assert_match "editions", shell_output("#{bin}/inkwell-daily status")
   end
+
+  def caveats
+    <<~EOS
+      inkwell-daily has been renamed to inkwell:
+
+        brew uninstall inkwell-daily
+        brew install randyellis-wealthberry/tap/inkwell
+    EOS
+  end
 end
