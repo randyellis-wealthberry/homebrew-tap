@@ -1,8 +1,8 @@
 class Inkwell < Formula
   desc "Morning newspaper about yesterday's agent work and commits"
   homepage "https://github.com/randyellis-wealthberry/inkwell"
-  url "https://github.com/randyellis-wealthberry/inkwell/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "268ef7a7821e1023d1231d8261ad8682d272cc1c4e26b323c24bca7c225d68f5"
+  url "https://github.com/randyellis-wealthberry/inkwell/archive/refs/tags/v2.0.1.tar.gz"
+  sha256 "cd2e5717358f8202b5c8828e8d44bcabcc5ea834f54ed2e9549fa6e4ef96f136"
   license "MIT"
 
   depends_on "node"
